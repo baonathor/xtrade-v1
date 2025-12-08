@@ -163,7 +163,7 @@ class ExtremeModelPredictor:
              # Fallback name
              weight_path = os.path.join(model_dir, "best_model.pt")
              
-        state_dict = torch.load(weight_path, map_location="cpu")
+        state_dict = torch.load(weight_path, map_location="cpu",weights_only=False)
         self.model.load_state_dict(state_dict)
         self.model.to(self.device)
         self.model.eval()

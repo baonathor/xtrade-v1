@@ -147,6 +147,17 @@ Install the required Python packages:
 pip install torch transformers pandas numpy scikit-learn
 ```
 
+## Important Setup Notes
+
+### 1. PyTorch Version
+It is highly recommended to use **PyTorch version 2.10 (pytorch-nightly)** to avoid potential compatibility errors.
+
+### 2. Git LFS & Checkpoints
+The model checkpoint file (`checkpoints_market_event_multitask/best_model_extreme.pt`) is stored using **Git Large File Storage (LFS)**.
+*   **Warning**: When cloning the repository, if you do not have Git LFS installed or configured, you may only download a small pointer file instead of the actual model.
+*   **Verification**: Check the file size of `best_model_extreme.pt`. It should be **over 400MB**.
+*   **Fix**: If the file is small (a few KB), please install Git LFS and pull the file, or download the original `best_model_extreme.pt` manually and replace the pointer file.
+
 ## Setup & Installation
 
 1.  **Directory Structure**:
